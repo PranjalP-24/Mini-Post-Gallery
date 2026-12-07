@@ -13,7 +13,7 @@ const Feed = () => {
 
     useEffect(()=>{
         //axios.get() --> tells that we are going to call an API and the method of this API is GET
-        axios.get("http://localhost:3000/posts")
+        axios.get(`${import.meta.env.VITE_API_URL}/posts`)
         .then((res)=>{
             setPosts(res.data.posts)
         })

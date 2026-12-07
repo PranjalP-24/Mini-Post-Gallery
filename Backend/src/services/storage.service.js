@@ -18,7 +18,6 @@ const imagekit = new ImageKit({
 // with the help of this buffer we will upload the file of the image
 // and imagekit jo bhi result return kar raha hoga usse hum return kara denge jaha bhi function call kar rahe honge
 async function uploadFile(buffer){
-    console.log(buffer)
     const result = await imagekit.files.upload({
         file: buffer.toString("base64"),
     

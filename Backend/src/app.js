@@ -5,7 +5,7 @@ const postModel = require("./models/post.model")
 const cors = require("cors")
 
 const app = express();
-app.use(cors())
+app.use(cors({ origin: process.env.FRONTEND_URL || "http://localhost:5173"}));
 app.use(express.json()); //this is for raw data format
 
 // for form-data format we use a different middleware

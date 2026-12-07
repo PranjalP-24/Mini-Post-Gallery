@@ -6,8 +6,8 @@ const Feed = () => {
     const [posts, setPosts] = useState([
         {
             _id: "1",
-            image: "https://images.unsplash.com/photo-1789267417633-769c7fc7d22e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
-            caption:"Beautiful mountain top"
+            image: "https://images.unsplash.com/photo-1620405959457-b2411a30cd78?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+            caption:"Please wait the posts are loading..."
         }
     ])
 
